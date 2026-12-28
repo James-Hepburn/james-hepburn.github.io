@@ -9,3 +9,8 @@ p, li { margin: 0 0 10px; }
 a { color: var(--red); }
 nav { margin-top: 28px; font-size: 15px; color: var(--soft); }
 @media (max-width: 720px) { main { margin: 0; border: 0; padding: 24px 20px; } }
+.game { display: flex; gap: 18px; align-items: flex-start; margin-top: 28px; }
+.game img { flex: none; border-radius: 18px; }
+.game h2 { margin: 0 0 2px; }
+.game p { margin: 0 0 4px; }
+.game nav { margin: 0; }
